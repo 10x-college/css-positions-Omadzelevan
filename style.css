@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  overflow-x: hidden;
+}
+/* ************* header   *********** */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 235px;
+}
+
+.title-div .title-h1 a {
+  text-decoration: none;
+  color: #13183f;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.btn-start {
+  padding: 20px 30px;
+  background-color: #13183f;
+  color: white;
+  border: none;
+  border-radius: 26px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn-start:hover {
+  background-color: #666ca3;
+}
+
+/* ************* hero section   *********** */
+
+main {
+  padding: 0rem 15rem;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5rem;
+  align-items: center;
+  /* padding-right: 5rem; */
+}
+
+.title {
+  max-width: 400px;
+}
+
+.title h2 {
+  font-size: 60px;
+  color: #13183f;
+  margin-bottom: 20px;
+  width: 600px;
+}
+.title p {
+  font-size: 16px;
+  color: #83869a;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.btn-join {
+  background: linear-gradient(180deg, #ff6f48 0%, #f02aa6 100%);
+  border: none;
+  border-radius: 26px;
+  color: white;
+  padding: 20px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-join:hover {
+  background: linear-gradient(180deg, #ff704891 0%, #f02aa78e 100%);
+}
+
+.members-reach {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+.reach-1 {
+  display: flex;
+  background-color: #ffffff;
+  width: 200px;
+  height: 120px;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 26px;
+  color: thistle;
+  box-shadow: 0px 34px 54px 0px #06168d29;
+  position: absolute;
+  bottom: 100px;
+  left: -100px;
+}
+
+.reach-2 {
+  display: flex;
+  background-color: #ffffff;
+  width: 150px;
+  height: 120px;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 26px;
+  color: thistle;
+  box-shadow: 0px 34px 54px 0px #06168d29;
+  position: absolute;
+
+  right: -100px;
+  top: 100px;
+}
+.reach-1 h3,
+.reach-2 h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #83869a;
+}
+.reach-1 p,
+.reach-2 p {
+  font-size: 40px;
+  color: #13183f;
+}
+
+.circle {
+  position: absolute;
+  width: 316px;
+  height: 1000px;
+  background: linear-gradient(180deg, #4851ff 0%, #f02aa6 100%);
+  bottom: -93px;
+  right: -250px;
+  rotate: calc(45deg);
+  z-index: -1;
+  border-left: 50%;
+  border-radius: 158.5px;
+}
+
+/* cards  courses */
+
+.courses {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  flex-direction: column;
+  margin-top: 15rem;
+
+}
+
+.row-1,
+.row-2,
+.row-3 {
+  display: flex;
+  /* gap: 11rem; */
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 3rem;
+}
+.card-first {
+  background: linear-gradient(180deg, #ff6f48 0%, #f02aa6 100%);
+  box-shadow: 0px 25px 50px 0px #06168d0b;
+  border-radius: 15px;
+  color: #ffffff;
+  font-weight: 800;
+  width: 455px;
+  height: 322px;
+  padding: 30px 50px;
+  font-size: 22px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-around;
+  width: 455px;
+  height: 322px;
+  background-color: #ffffff;
+  box-shadow: 1px 25px 50px 0px #06168d25;
+  border-radius: 15px;
+  padding: 30px 50px;
+  position: relative;
+}
+
+.btn-enroll {
+  border: none;
+  background-color: #ffffff;
+  color: var(--color-pink-600, #f74780);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-enroll:hover {
+  color: #ff6f48;
+}
+
+.card img{
+  position: absolute;
+  top: -30px;
+  left: 30px;
+}
+
+.card h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #13183f;
+}
+
+
+.footer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 235px;
+  background-color: #13183F;
+  color: #ffffff;
+}
+
+.footer button{
+  background: linear-gradient(180deg, #4851FF 0%, #F02AA6 100%);
+
+}
+.footer button:hover{
+  background: linear-gradient(180deg, #4851FF 0%, #f02aa788 100%);
+
+}
